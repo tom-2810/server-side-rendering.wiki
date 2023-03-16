@@ -1,4 +1,4 @@
-# Redesign
+# 🔃 Redesign
 
 Aangezien ik bij dezelfde opdrachtgever ben gebleven én mijn uitwerking als één van de favorieten werd gekozen, moet ik niet te veel afwijken. Voor deze leertaak focus ik me dus voornamelijk op kleine aanpassingen en toevoegingen om aan de nieuwe, dan wel verscherpte wensen van de opdrachtgever te voldoen. Binnen ons Vervoerregio Amsterdam groepje hebben we besloten om de succescriteria van iedere richtlijn een wat prominentere rol te laten spelen. Met dit concept in gedachte heb ik mijn ontwerp geleidelijk aan proberen te passen. Zo zul je zien dat ik eerst iets COMPLEET anders wilde, waarna ik weer terug ging naar de basis. Momenteel heb ik nog geen breakdown, aangezien ik het prettiger vind om in Figma te werken. Het ontwerp is nog niet definitief. De data uit de API is ook nog niet volledig afgestemd op de succescriteria.
 
