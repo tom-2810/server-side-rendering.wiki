@@ -27,6 +27,6 @@ https://github.com/tom-2810/server-side-rendering/issues?q=is%3Aissue+is%3Aclose
 
 Na de sprint review van 10 maart heb ik een positieve issue ontvangen en een verbeterpunt. Ik moest namelijk nog de routing in orde maken, wat nu wel geïmplementeerd is. 
 
-# Responsive
+# 📱 Responsive
 
 Ook wilde ik de responsiveness waarborgen. Na een check voor mobiel formaat zag ik dat alle content op de home page verkeert gerangschikt werd, namelijk alles horizontaal. Met een gerichte selector heb ik dit kunnen oplossen. De oorzaak hiervoor is dat ik iedere pagina met een algemene en aparte stylesheets style. Eerst leek me dit een goed idee, maar blijkt nu toch kleine nadelen te hebben. Dit ga ik nog optimaliseren door middel van refactoren.
