@@ -14,3 +14,7 @@
 ## Contact
 
 ![image](https://user-images.githubusercontent.com/112861614/225773964-81be908c-aba1-48b9-9535-87132ddd1850.png)
+
+# Review
+
+Na de sprint review van 10 maart heb ik een positieve issue ontvangen en een verbeterpunt. Ik moest namelijk nog de routing in orde maken, wat nu wel geïmplementeerd is. 
