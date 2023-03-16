@@ -1,3 +1,9 @@
+# Sprint planning
+
+Tijdens de sprintplanning hebben we in een [Miro Board](https://miro.com/app/board/uXjVPhXSEn0=/) de belangrijkste onderdelen van de websites gecategoriseerd.
+Zo kregen we zicht in welke informatie nog niet in de API stond, welke wel en wat de opdrachtgever het meest aansprak.
+Ook hebben we met de opdrachtgever besproken dat we voor sprint 8 geen sprint review houden, aangezien er weinig visuele veranderingen zullen plaatsvinden. Daarnaast hebben we wat basis concepten over de API uitgelegd, zodat ze wat meer beeld krijgen bij de werkzaamheden en proces rondom Toolgankelijk.
+
 # User Stories
 
 Tijdens sprint 8 ga ik de volgende twee user stories behandelen.
