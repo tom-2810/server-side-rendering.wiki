@@ -14,7 +14,7 @@ Tijdens sprint 8 ga ik de volgende twee user stories behandelen.
 
 # Briefing/debriefing
 
-We hebben als groep samen met de opdrachtgever besloten om een gezamenlijke debriefing te sturen, welke Sascha had geschreven en gecontroleerd door ons allemaal.
+We hebben als groep samen met de opdrachtgever besloten om een gezamenlijke debriefing te sturen, welke Sascha had geschreven en gecontroleerd door ons allemaal. Tijdens de briefing heeft de opdrachtgever aangegeven welke uitwerkingen ze het mooiste/beste vonden. Dit geeft ons wat meer richting en komen zo steeds meer naar een compleet product.
 
 ![image](https://user-images.githubusercontent.com/112861614/224166281-5fb3fad5-5aa3-4a11-abe6-231492fb7a99.png)
 
