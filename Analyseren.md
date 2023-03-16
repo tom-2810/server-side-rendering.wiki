@@ -17,3 +17,7 @@ Tijdens sprint 8 ga ik de volgende twee user stories behandelen.
 We hebben als groep samen met de opdrachtgever besloten om een gezamenlijke debriefing te sturen, welke Sascha had geschreven en gecontroleerd door ons allemaal.
 
 ![image](https://user-images.githubusercontent.com/112861614/224166281-5fb3fad5-5aa3-4a11-abe6-231492fb7a99.png)
+
+# Techniek
+
+Voor deze leertaak zal ik leren een server side website te maken, door middel van Node, EJS en Express. Hiermee ga ik een routing maken, die voor navigatie tussen de pagina's zorgt.
